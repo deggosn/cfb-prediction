@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T07:17:27.151510+00:00",
+  "generated_at": "2026-12-04T19:40:14.481491+00:00",
   "season": 2026,
   "week": 14,
   "teams": {
@@ -53,6 +53,22 @@
       "matched": true,
       "injuries": [
         {
+          "player_name": null,
+          "position": null,
+          "status": null,
+          "body_part": "Hip",
+          "confidence_score": 0.75,
+          "source_headline": "What every CFB team is wearing this conference championship weekend. Teams have adopted several philosophies about what to wear for their respective title games, from classic threads to alternate colors."
+        },
+        {
+          "player_name": null,
+          "position": null,
+          "status": null,
+          "body_part": "Hip",
+          "confidence_score": 0.75,
+          "source_headline": "Connelly: Breaking down all 10 conference championship games. Conference championships and CFP spots and seeding are on the line. We've got the keys to every matchup."
+        },
+        {
           "player_name": "Texas' Sarkisian",
           "position": null,
           "status": null,
@@ -67,28 +83,28 @@
           "body_part": "Hip",
           "confidence_score": 0.75,
           "source_headline": "Betting lines for conference championships: Utes, Hurricanes slim favorites. Pdds and FPI predictions for all 10 conference championship games including Utah-Texas Tech, Miami-Wake Forest, Georgia-Texas."
-        },
-        {
-          "player_name": null,
-          "position": null,
-          "status": null,
-          "body_part": "Foot",
-          "confidence_score": 0.75,
-          "source_headline": "One bet to make on every 2026 college football conference championship game. Let's break down the numbers behind every conference championship game, from the Power 4 to the Group of 6."
-        },
-        {
-          "player_name": null,
-          "position": null,
-          "status": null,
-          "body_part": "Foot",
-          "confidence_score": 0.75,
-          "source_headline": "Who's on the College Football Playoff bubble after committee's fifth ranking?. A conference-by-conference look at which teams are locks for the playoff, who's close and who's out."
         }
       ]
     },
     "Buffalo": {
       "matched": true,
       "injuries": [
+        {
+          "player_name": null,
+          "position": null,
+          "status": null,
+          "body_part": "Hip",
+          "confidence_score": 0.75,
+          "source_headline": "What every CFB team is wearing this conference championship weekend. Teams have adopted several philosophies about what to wear for their respective title games, from classic threads to alternate colors."
+        },
+        {
+          "player_name": null,
+          "position": null,
+          "status": null,
+          "body_part": "Hip",
+          "confidence_score": 0.75,
+          "source_headline": "Connelly: Breaking down all 10 conference championship games. Conference championships and CFP spots and seeding are on the line. We've got the keys to every matchup."
+        },
         {
           "player_name": null,
           "position": null,
@@ -221,17 +237,17 @@
           "player_name": null,
           "position": null,
           "status": null,
-          "body_part": "Back",
+          "body_part": "Hip",
           "confidence_score": 0.75,
-          "source_headline": "Watch all-time best SEC Championship Game moments. Ahead of the 2026 SEC Championship Game, look back at the most legendary plays and wins dating back to 1992 as the game's historic 35-year run comes to an end."
+          "source_headline": "What every CFB team is wearing this conference championship weekend. Teams have adopted several philosophies about what to wear for their respective title games, from classic threads to alternate colors."
         },
         {
-          "player_name": "Texas' Sarkisian",
+          "player_name": null,
           "position": null,
           "status": null,
           "body_part": "Hip",
           "confidence_score": 0.75,
-          "source_headline": "Texas' Sarkisian says it'd be wrong to penalize losers of conference title games. Texas coach Steve Sarkisian doesn't believe teams competing in conference championship games should be penalized in the CFP committee's final rankings."
+          "source_headline": "Connelly: Breaking down all 10 conference championship games. Conference championships and CFP spots and seeding are on the line. We've got the keys to every matchup."
         },
         {
           "player_name": null,
@@ -239,13 +255,37 @@
           "status": null,
           "body_part": "Back",
           "confidence_score": 0.75,
-          "source_headline": "Ranking the 35 best conference championship games ever. With the 24-team playoff ending the conference championship system next season, Bill Connelly looks back at the best title games ever played."
+          "source_headline": "2027 NFL draft Big Board rankings: Mel Kiper's top 25 prospects, best by position. Four quarterbacks who could go early? More changes in the rankings? Mel Kiper Jr. stacks the best players on the 2027 draft board as of December."
+        },
+        {
+          "player_name": null,
+          "position": null,
+          "status": null,
+          "body_part": "Back",
+          "confidence_score": 0.75,
+          "source_headline": "Watch all-time best SEC Championship Game moments. Ahead of the 2026 SEC Championship Game, look back at the most legendary plays and wins dating back to 1992 as the game's historic 35-year run comes to an end."
         }
       ]
     },
     "Georgia Southern": {
       "matched": true,
       "injuries": [
+        {
+          "player_name": null,
+          "position": null,
+          "status": null,
+          "body_part": "Hip",
+          "confidence_score": 0.75,
+          "source_headline": "What every CFB team is wearing this conference championship weekend. Teams have adopted several philosophies about what to wear for their respective title games, from classic threads to alternate colors."
+        },
+        {
+          "player_name": null,
+          "position": null,
+          "status": null,
+          "body_part": "Hip",
+          "confidence_score": 0.75,
+          "source_headline": "Connelly: Breaking down all 10 conference championship games. Conference championships and CFP spots and seeding are on the line. We've got the keys to every matchup."
+        },
         {
           "player_name": null,
           "position": null,
@@ -280,12 +320,20 @@
       "matched": true,
       "injuries": [
         {
-          "player_name": "Texas' Sarkisian",
+          "player_name": null,
           "position": null,
           "status": null,
           "body_part": "Hip",
           "confidence_score": 0.75,
-          "source_headline": "Texas' Sarkisian says it'd be wrong to penalize losers of conference title games. Texas coach Steve Sarkisian doesn't believe teams competing in conference championship games should be penalized in the CFP committee's final rankings."
+          "source_headline": "What every CFB team is wearing this conference championship weekend. Teams have adopted several philosophies about what to wear for their respective title games, from classic threads to alternate colors."
+        },
+        {
+          "player_name": null,
+          "position": null,
+          "status": null,
+          "body_part": "Hip",
+          "confidence_score": 0.75,
+          "source_headline": "Connelly: Breaking down all 10 conference championship games. Conference championships and CFP spots and seeding are on the line. We've got the keys to every matchup."
         },
         {
           "player_name": null,
@@ -293,15 +341,15 @@
           "status": null,
           "body_part": "Back",
           "confidence_score": 0.75,
-          "source_headline": "Ranking the 35 best conference championship games ever. With the 24-team playoff ending the conference championship system next season, Bill Connelly looks back at the best title games ever played."
+          "source_headline": "2027 NFL draft Big Board rankings: Mel Kiper's top 25 prospects, best by position. Four quarterbacks who could go early? More changes in the rankings? Mel Kiper Jr. stacks the best players on the 2027 draft board as of December."
         },
         {
-          "player_name": null,
+          "player_name": "Texas' Sarkisian",
           "position": null,
           "status": null,
           "body_part": "Hip",
           "confidence_score": 0.75,
-          "source_headline": "No. 10 Indiana, No. 15 UCLA will lean on defensive strengths in the Big Ten championship game finale. \u2014 No. 10 Indiana and No. 15 UCLA can toss out the..."
+          "source_headline": "Texas' Sarkisian says it'd be wrong to penalize losers of conference title games. Texas coach Steve Sarkisian doesn't believe teams competing in conference championship games should be penalized in the CFP committee's final rankings."
         }
       ]
     },
@@ -314,15 +362,23 @@
           "status": null,
           "body_part": "Hip",
           "confidence_score": 0.75,
-          "source_headline": "Betting lines for conference championships: Utes, Hurricanes slim favorites. Pdds and FPI predictions for all 10 conference championship games including Utah-Texas Tech, Miami-Wake Forest, Georgia-Texas."
+          "source_headline": "What every CFB team is wearing this conference championship weekend. Teams have adopted several philosophies about what to wear for their respective title games, from classic threads to alternate colors."
         },
         {
           "player_name": null,
           "position": null,
           "status": null,
-          "body_part": "Shin",
+          "body_part": "Hip",
           "confidence_score": 0.75,
-          "source_headline": "Creel has 3 total TDs in 4th quarter, Jacksonville States beats Missouri State 25-20. \u2014 Caden Creel threw two touchdown passes and added a 22-yard rushing TD in the final 13 minutes to help Jacksonville State overcome a 17-point fourth-quarter deficit and beat Missouri State 25-20 on Saturday."
+          "source_headline": "Connelly: Breaking down all 10 conference championship games. Conference championships and CFP spots and seeding are on the line. We've got the keys to every matchup."
+        },
+        {
+          "player_name": null,
+          "position": null,
+          "status": null,
+          "body_part": "Hip",
+          "confidence_score": 0.75,
+          "source_headline": "Betting lines for conference championships: Utes, Hurricanes slim favorites. Pdds and FPI predictions for all 10 conference championship games including Utah-Texas Tech, Miami-Wake Forest, Georgia-Texas."
         }
       ]
     },
@@ -575,6 +631,22 @@
           "status": null,
           "body_part": "Hip",
           "confidence_score": 0.75,
+          "source_headline": "What every CFB team is wearing this conference championship weekend. Teams have adopted several philosophies about what to wear for their respective title games, from classic threads to alternate colors."
+        },
+        {
+          "player_name": null,
+          "position": null,
+          "status": null,
+          "body_part": "Hip",
+          "confidence_score": 0.75,
+          "source_headline": "Connelly: Breaking down all 10 conference championship games. Conference championships and CFP spots and seeding are on the line. We've got the keys to every matchup."
+        },
+        {
+          "player_name": null,
+          "position": null,
+          "status": null,
+          "body_part": "Hip",
+          "confidence_score": 0.75,
           "source_headline": "Betting lines for conference championships: Utes, Hurricanes slim favorites. Pdds and FPI predictions for all 10 conference championship games including Utah-Texas Tech, Miami-Wake Forest, Georgia-Texas."
         },
         {
@@ -592,14 +664,6 @@
           "body_part": "Back",
           "confidence_score": 0.75,
           "source_headline": "North Texas rides emergency QB James Tyre to win, lands in American title game. Down three quarterbacks, North Texas turned to wide receiver James Tyre, who stepped in as an emergency QB to help the Mean Green clinch a spot in the American Conference title game."
-        },
-        {
-          "player_name": null,
-          "position": null,
-          "status": null,
-          "body_part": "Hip",
-          "confidence_score": 0.75,
-          "source_headline": "Tyre leads North Texas to 23-8 win over UAB for spot in American Conference title game. \u2014 James Tyre threw for 122 yards and a touchdown and ran for a score and North Texas beat UAB 23-8 on Saturday, clinching a spot in the American Conference championship game for the Mean Green."
         }
       ]
     },
@@ -630,6 +694,22 @@
           "player_name": null,
           "position": null,
           "status": null,
+          "body_part": "Hip",
+          "confidence_score": 0.75,
+          "source_headline": "What every CFB team is wearing this conference championship weekend. Teams have adopted several philosophies about what to wear for their respective title games, from classic threads to alternate colors."
+        },
+        {
+          "player_name": null,
+          "position": null,
+          "status": null,
+          "body_part": "Hip",
+          "confidence_score": 0.75,
+          "source_headline": "Connelly: Breaking down all 10 conference championship games. Conference championships and CFP spots and seeding are on the line. We've got the keys to every matchup."
+        },
+        {
+          "player_name": null,
+          "position": null,
+          "status": null,
           "body_part": "Foot",
           "confidence_score": 0.75,
           "source_headline": "Ranking the top 75 college football recruiting classes for 2027. Where the top 75 classes stand as the early signing period opens."
@@ -641,22 +721,6 @@
           "body_part": "Hip",
           "confidence_score": 0.75,
           "source_headline": "Betting lines for conference championships: Utes, Hurricanes slim favorites. Pdds and FPI predictions for all 10 conference championship games including Utah-Texas Tech, Miami-Wake Forest, Georgia-Texas."
-        },
-        {
-          "player_name": null,
-          "position": null,
-          "status": null,
-          "body_part": "Foot",
-          "confidence_score": 0.75,
-          "source_headline": "One bet to make on every 2026 college football conference championship game. Let's break down the numbers behind every conference championship game, from the Power 4 to the Group of 6."
-        },
-        {
-          "player_name": "Backup QB Julian",
-          "position": null,
-          "status": null,
-          "body_part": "Back",
-          "confidence_score": 0.75,
-          "source_headline": "Backup QB Julian Dugger guides Washington State past San Diego State 20-14 in regular-season finale. \u2014 Backup quarterback Julian Dugger rushed for 185 yards and a touchdown to lead Washington State to a 20-14 victory over San Diego State on Saturday night in a flex game to close out the regular season."
         }
       ]
     },
@@ -755,28 +819,36 @@
       "matched": true,
       "injuries": [
         {
-          "player_name": "Texas' Sarkisian",
+          "player_name": null,
           "position": null,
           "status": null,
-          "body_part": "Hip",
+          "body_part": "Foot",
           "confidence_score": 0.75,
-          "source_headline": "Texas' Sarkisian says it'd be wrong to penalize losers of conference title games. Texas coach Steve Sarkisian doesn't believe teams competing in conference championship games should be penalized in the CFP committee's final rankings."
+          "source_headline": "Where is 'College GameDay'? 2026 schedule, locations, recaps. What is the \"College GameDay\" schedule? Find out more about where the program will be each week of the 2026 college football season."
         },
         {
           "player_name": null,
           "position": null,
           "status": null,
-          "body_part": "Back",
+          "body_part": "Hip",
           "confidence_score": 0.75,
-          "source_headline": "Ranking the 35 best conference championship games ever. With the 24-team playoff ending the conference championship system next season, Bill Connelly looks back at the best title games ever played."
+          "source_headline": "What to know about 'College GameDay' at the SEC Championship. \"College GameDay\" heads to Atlanta for the SEC Championship."
         },
         {
-          "player_name": "Gene Chizik",
+          "player_name": null,
           "position": null,
           "status": null,
-          "body_part": "Foot",
+          "body_part": "Hip",
           "confidence_score": 0.75,
-          "source_headline": "Gene Chizik names some of the SEC's best for his end-of-season awards. Chizik dishes out accolades for some of the SEC's top players this season on both sides of the football, starting with his offensive player of the year in UGA's Gunner Stockton."
+          "source_headline": "What every CFB team is wearing this conference championship weekend. Teams have adopted several philosophies about what to wear for their respective title games, from classic threads to alternate colors."
+        },
+        {
+          "player_name": null,
+          "position": null,
+          "status": null,
+          "body_part": "Hip",
+          "confidence_score": 0.75,
+          "source_headline": "Connelly: Breaking down all 10 conference championship games. Conference championships and CFP spots and seeding are on the line. We've got the keys to every matchup."
         }
       ]
     },
@@ -784,28 +856,36 @@
       "matched": true,
       "injuries": [
         {
-          "player_name": "Texas' Sarkisian",
+          "player_name": null,
           "position": null,
           "status": null,
-          "body_part": "Hip",
+          "body_part": "Foot",
           "confidence_score": 0.75,
-          "source_headline": "Texas' Sarkisian says it'd be wrong to penalize losers of conference title games. Texas coach Steve Sarkisian doesn't believe teams competing in conference championship games should be penalized in the CFP committee's final rankings."
+          "source_headline": "Where is 'College GameDay'? 2026 schedule, locations, recaps. What is the \"College GameDay\" schedule? Find out more about where the program will be each week of the 2026 college football season."
         },
         {
           "player_name": null,
           "position": null,
           "status": null,
-          "body_part": "Back",
+          "body_part": "Hip",
           "confidence_score": 0.75,
-          "source_headline": "Ranking the 35 best conference championship games ever. With the 24-team playoff ending the conference championship system next season, Bill Connelly looks back at the best title games ever played."
+          "source_headline": "What to know about 'College GameDay' at the SEC Championship. \"College GameDay\" heads to Atlanta for the SEC Championship."
         },
         {
-          "player_name": "Gene Chizik",
+          "player_name": null,
           "position": null,
           "status": null,
-          "body_part": "Foot",
+          "body_part": "Hip",
           "confidence_score": 0.75,
-          "source_headline": "Gene Chizik names some of the SEC's best for his end-of-season awards. Chizik dishes out accolades for some of the SEC's top players this season on both sides of the football, starting with his offensive player of the year in UGA's Gunner Stockton."
+          "source_headline": "What every CFB team is wearing this conference championship weekend. Teams have adopted several philosophies about what to wear for their respective title games, from classic threads to alternate colors."
+        },
+        {
+          "player_name": null,
+          "position": null,
+          "status": null,
+          "body_part": "Hip",
+          "confidence_score": 0.75,
+          "source_headline": "Connelly: Breaking down all 10 conference championship games. Conference championships and CFP spots and seeding are on the line. We've got the keys to every matchup."
         }
       ]
     },
@@ -846,28 +926,28 @@
       "matched": true,
       "injuries": [
         {
+          "player_name": null,
+          "position": null,
+          "status": null,
+          "body_part": "Hip",
+          "confidence_score": 0.75,
+          "source_headline": "Connelly: Breaking down all 10 conference championship games. Conference championships and CFP spots and seeding are on the line. We've got the keys to every matchup."
+        },
+        {
+          "player_name": null,
+          "position": null,
+          "status": null,
+          "body_part": "Back",
+          "confidence_score": 0.75,
+          "source_headline": "2027 NFL draft Big Board rankings: Mel Kiper's top 25 prospects, best by position. Four quarterbacks who could go early? More changes in the rankings? Mel Kiper Jr. stacks the best players on the 2027 draft board as of December."
+        },
+        {
           "player_name": "Texas' Sarkisian",
           "position": null,
           "status": null,
           "body_part": "Hip",
           "confidence_score": 0.75,
           "source_headline": "Texas' Sarkisian says it'd be wrong to penalize losers of conference title games. Texas coach Steve Sarkisian doesn't believe teams competing in conference championship games should be penalized in the CFP committee's final rankings."
-        },
-        {
-          "player_name": null,
-          "position": null,
-          "status": null,
-          "body_part": "Foot",
-          "confidence_score": 0.75,
-          "source_headline": "Ranking the top 75 college football recruiting classes for 2027. Where the top 75 classes stand as the early signing period opens."
-        },
-        {
-          "player_name": null,
-          "position": null,
-          "status": null,
-          "body_part": "Hip",
-          "confidence_score": 0.75,
-          "source_headline": "Betting lines for conference championships: Utes, Hurricanes slim favorites. Pdds and FPI predictions for all 10 conference championship games including Utah-Texas Tech, Miami-Wake Forest, Georgia-Texas."
         }
       ]
     },
@@ -878,6 +958,22 @@
     "Wake Forest": {
       "matched": true,
       "injuries": [
+        {
+          "player_name": null,
+          "position": null,
+          "status": null,
+          "body_part": "Hip",
+          "confidence_score": 0.75,
+          "source_headline": "What every CFB team is wearing this conference championship weekend. Teams have adopted several philosophies about what to wear for their respective title games, from classic threads to alternate colors."
+        },
+        {
+          "player_name": null,
+          "position": null,
+          "status": null,
+          "body_part": "Hip",
+          "confidence_score": 0.75,
+          "source_headline": "Connelly: Breaking down all 10 conference championship games. Conference championships and CFP spots and seeding are on the line. We've got the keys to every matchup."
+        },
         {
           "player_name": "Texas' Sarkisian",
           "position": null,
@@ -893,22 +989,6 @@
           "body_part": "Back",
           "confidence_score": 0.75,
           "source_headline": "Ranking the 35 best conference championship games ever. With the 24-team playoff ending the conference championship system next season, Bill Connelly looks back at the best title games ever played."
-        },
-        {
-          "player_name": null,
-          "position": null,
-          "status": null,
-          "body_part": "Foot",
-          "confidence_score": 0.75,
-          "source_headline": "Ranking the top 75 college football recruiting classes for 2027. Where the top 75 classes stand as the early signing period opens."
-        },
-        {
-          "player_name": null,
-          "position": null,
-          "status": null,
-          "body_part": "Hip",
-          "confidence_score": 0.75,
-          "source_headline": "Betting lines for conference championships: Utes, Hurricanes slim favorites. Pdds and FPI predictions for all 10 conference championship games including Utah-Texas Tech, Miami-Wake Forest, Georgia-Texas."
         }
       ]
     },
