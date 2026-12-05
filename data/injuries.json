@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T19:40:14.481491+00:00",
+  "generated_at": "2026-12-05T18:59:19.587465+00:00",
   "season": 2026,
   "week": 14,
   "teams": {
@@ -53,36 +53,28 @@
       "matched": true,
       "injuries": [
         {
+          "player_name": "Boise State",
+          "position": null,
+          "status": null,
+          "body_part": "Foot",
+          "confidence_score": 0.75,
+          "source_headline": "Boise State secures Pac-12 championship, eyes 'huge opportunity' in CFP. Boise State defeated San Diego State 28-17 in the Pac-12 championship game to improve to 11-2 with a victory that likely wraps up a berth in the 12-team College Football Playoff."
+        },
+        {
+          "player_name": null,
+          "position": null,
+          "status": null,
+          "body_part": "Foot",
+          "confidence_score": 0.75,
+          "source_headline": "No. 23 Boise State beats San Diego State 28-17 in Pac-12 title game to likely wrap up playoff spot. \u2014 Sire Gaines ran for a career-best three touchdowns and No. 23 Boise State beat San Diego State 28-17 on Friday night in the Pac-12 championship game to likely wrap up a spot in the College Football Playoff."
+        },
+        {
           "player_name": null,
           "position": null,
           "status": null,
           "body_part": "Hip",
           "confidence_score": 0.75,
           "source_headline": "What every CFB team is wearing this conference championship weekend. Teams have adopted several philosophies about what to wear for their respective title games, from classic threads to alternate colors."
-        },
-        {
-          "player_name": null,
-          "position": null,
-          "status": null,
-          "body_part": "Hip",
-          "confidence_score": 0.75,
-          "source_headline": "Connelly: Breaking down all 10 conference championship games. Conference championships and CFP spots and seeding are on the line. We've got the keys to every matchup."
-        },
-        {
-          "player_name": "Texas' Sarkisian",
-          "position": null,
-          "status": null,
-          "body_part": "Hip",
-          "confidence_score": 0.75,
-          "source_headline": "Texas' Sarkisian says it'd be wrong to penalize losers of conference title games. Texas coach Steve Sarkisian doesn't believe teams competing in conference championship games should be penalized in the CFP committee's final rankings."
-        },
-        {
-          "player_name": null,
-          "position": null,
-          "status": null,
-          "body_part": "Hip",
-          "confidence_score": 0.75,
-          "source_headline": "Betting lines for conference championships: Utes, Hurricanes slim favorites. Pdds and FPI predictions for all 10 conference championship games including Utah-Texas Tech, Miami-Wake Forest, Georgia-Texas."
         }
       ]
     },
@@ -234,20 +226,12 @@
       "matched": true,
       "injuries": [
         {
-          "player_name": null,
+          "player_name": "McGee Essay",
           "position": null,
           "status": null,
-          "body_part": "Hip",
+          "body_part": "Back",
           "confidence_score": 0.75,
-          "source_headline": "What every CFB team is wearing this conference championship weekend. Teams have adopted several philosophies about what to wear for their respective title games, from classic threads to alternate colors."
-        },
-        {
-          "player_name": null,
-          "position": null,
-          "status": null,
-          "body_part": "Hip",
-          "confidence_score": 0.75,
-          "source_headline": "Connelly: Breaking down all 10 conference championship games. Conference championships and CFP spots and seeding are on the line. We've got the keys to every matchup."
+          "source_headline": "McGee Essay: Gunner Stockton's always wanted to be Top Dawg. SEC Network's Ryan McGee looks back at Stockton's journey and how he always wanted to lead Georgia to the mountaintop."
         },
         {
           "player_name": null,
@@ -255,21 +239,29 @@
           "status": null,
           "body_part": "Back",
           "confidence_score": 0.75,
-          "source_headline": "2027 NFL draft Big Board rankings: Mel Kiper's top 25 prospects, best by position. Four quarterbacks who could go early? More changes in the rankings? Mel Kiper Jr. stacks the best players on the 2027 draft board as of December."
+          "source_headline": "Ranking the 35 best conference championship games ever. With the 24-team playoff ending the conference championship system next season, Bill Connelly looks back at the best title games ever played."
         },
         {
-          "player_name": null,
+          "player_name": "Texas' Colin Simmons",
           "position": null,
-          "status": null,
+          "status": "QUESTIONABLE",
           "body_part": "Back",
-          "confidence_score": 0.75,
-          "source_headline": "Watch all-time best SEC Championship Game moments. Ahead of the 2026 SEC Championship Game, look back at the most legendary plays and wins dating back to 1992 as the game's historic 35-year run comes to an end."
+          "confidence_score": 1.0,
+          "source_headline": "Texas' Colin Simmons ready for full workload vs. Georgia, sources say. Texas star pass rusher Colin Simmons is expected to return for the SEC championship game, while Georgia running back Nate Frazier is considered a game-time decision, sources told ESPN."
         }
       ]
     },
     "Georgia Southern": {
       "matched": true,
       "injuries": [
+        {
+          "player_name": "Georgia Southern",
+          "position": null,
+          "status": null,
+          "body_part": "Hip",
+          "confidence_score": 0.75,
+          "source_headline": "Georgia Southern beats La Tech 41-17 in 2nd second meeting in 6 days to claim Sun Belt championship. \u2014 Max Johnson threw for 309 yards and two touchdowns, Alex Taylor had 91 yards receiving and two scores, and Georgia Southern beat Louisiana Tech 41-17 on Friday night in their second meeting in six days to claim the Sun Belt championship."
+        },
         {
           "player_name": null,
           "position": null,
@@ -293,14 +285,6 @@
           "body_part": "Hip",
           "confidence_score": 0.75,
           "source_headline": "Betting lines for conference championships: Utes, Hurricanes slim favorites. Pdds and FPI predictions for all 10 conference championship games including Utah-Texas Tech, Miami-Wake Forest, Georgia-Texas."
-        },
-        {
-          "player_name": "Georgia Southern's",
-          "position": null,
-          "status": null,
-          "body_part": "Hip",
-          "confidence_score": 0.75,
-          "source_headline": "Georgia Southern's 12 sacks, Weston Bryan's 3 total TDs lead to 41-3 rout of Louisiana Tech. \u2014 The Georgia Southern defense recorded a school-record 12 sacks, Weston Bryan accounted for three touchdowns and the Eagles earned the right to host the Sun Belt Conference championship game, defeating Louisiana Tech 41-3 on Saturday."
         }
       ]
     },
@@ -319,6 +303,14 @@
     "Indiana": {
       "matched": true,
       "injuries": [
+        {
+          "player_name": null,
+          "position": null,
+          "status": null,
+          "body_part": "Back",
+          "confidence_score": 0.75,
+          "source_headline": "Ranking the 35 best conference championship games ever. With the 24-team playoff ending the conference championship system next season, Bill Connelly looks back at the best title games ever played."
+        },
         {
           "player_name": null,
           "position": null,
@@ -342,14 +334,6 @@
           "body_part": "Back",
           "confidence_score": 0.75,
           "source_headline": "2027 NFL draft Big Board rankings: Mel Kiper's top 25 prospects, best by position. Four quarterbacks who could go early? More changes in the rankings? Mel Kiper Jr. stacks the best players on the 2027 draft board as of December."
-        },
-        {
-          "player_name": "Texas' Sarkisian",
-          "position": null,
-          "status": null,
-          "body_part": "Hip",
-          "confidence_score": 0.75,
-          "source_headline": "Texas' Sarkisian says it'd be wrong to penalize losers of conference title games. Texas coach Steve Sarkisian doesn't believe teams competing in conference championship games should be penalized in the CFP committee's final rankings."
         }
       ]
     },
@@ -452,28 +436,28 @@
       "matched": true,
       "injuries": [
         {
+          "player_name": null,
+          "position": null,
+          "status": null,
+          "body_part": "Foot",
+          "confidence_score": 0.75,
+          "source_headline": "Most college football conference championship titles by team. Oklahoma has won more conference championships than any other college football team, with 50 titles. Check out other top performers now."
+        },
+        {
+          "player_name": null,
+          "position": null,
+          "status": null,
+          "body_part": "Foot",
+          "confidence_score": 0.75,
+          "source_headline": "Michigan picks Derek Kerr as interim AD to assess Kyle Whittingham. Michigan has chosen Derek Kerr, a former airline executive and Wolverines baseball alumnus, as interim athletic director. He is set to be charged with assessing the future of football coach Kyle Whittingham."
+        },
+        {
           "player_name": "Jay Hill",
           "position": null,
           "status": null,
           "body_part": "Foot",
           "confidence_score": 0.75,
           "source_headline": "Jay Hill finalizes deal to coach Cincinnati after stint as Michigan DC. Jay Hill was named the next football coach at Cincinnati."
-        },
-        {
-          "player_name": null,
-          "position": null,
-          "status": null,
-          "body_part": "Foot",
-          "confidence_score": 0.75,
-          "source_headline": "Sources: Cincinnati targeting Michigan DC Jay Hill to be next football coach. Cincinnati is targeting Michigan defensive coordinator Jay Hill to be its next football coach, sources told ESPN's Pete Thamel on Wednesday."
-        },
-        {
-          "player_name": null,
-          "position": null,
-          "status": null,
-          "body_part": "Foot",
-          "confidence_score": 0.75,
-          "source_headline": "Ranking the top 75 college football recruiting classes for 2027. Where the top 75 classes stand as the early signing period opens."
         }
       ]
     },
@@ -539,6 +523,30 @@
       "matched": true,
       "injuries": [
         {
+          "player_name": "New Mexico",
+          "position": null,
+          "status": null,
+          "body_part": "Hip",
+          "confidence_score": 0.75,
+          "source_headline": "New Mexico wins Mountain West Conference championship 30-27 after NDSU misses late field goal. \u2014 Luke Moga threw for 232 yards and a touchdown, Nick Romero made a go-ahead field goal with 2:55 remaining and New Mexico beat North Dakota State 30-27 on Friday night for its first..."
+        },
+        {
+          "player_name": null,
+          "position": null,
+          "status": null,
+          "body_part": "Hip",
+          "confidence_score": 0.75,
+          "source_headline": "What every CFB team is wearing this conference championship weekend. Teams have adopted several philosophies about what to wear for their respective title games, from classic threads to alternate colors."
+        },
+        {
+          "player_name": null,
+          "position": null,
+          "status": null,
+          "body_part": "Hip",
+          "confidence_score": 0.75,
+          "source_headline": "Connelly: Breaking down all 10 conference championship games. Conference championships and CFP spots and seeding are on the line. We've got the keys to every matchup."
+        },
+        {
           "player_name": null,
           "position": null,
           "status": null,
@@ -553,30 +561,6 @@
           "body_part": "Hip",
           "confidence_score": 0.75,
           "source_headline": "Betting lines for conference championships: Utes, Hurricanes slim favorites. Pdds and FPI predictions for all 10 conference championship games including Utah-Texas Tech, Miami-Wake Forest, Georgia-Texas."
-        },
-        {
-          "player_name": null,
-          "position": null,
-          "status": null,
-          "body_part": "Foot",
-          "confidence_score": 0.75,
-          "source_headline": "One bet to make on every 2026 college football conference championship game. Let's break down the numbers behind every conference championship game, from the Power 4 to the Group of 6."
-        },
-        {
-          "player_name": null,
-          "position": null,
-          "status": null,
-          "body_part": "Foot",
-          "confidence_score": 0.75,
-          "source_headline": "Who's on the College Football Playoff bubble after committee's fifth ranking?. A conference-by-conference look at which teams are locks for the playoff, who's close and who's out."
-        },
-        {
-          "player_name": "New Mexico's Jason",
-          "position": null,
-          "status": null,
-          "body_part": "Foot",
-          "confidence_score": 0.75,
-          "source_headline": "New Mexico's Jason Eck reaches deal to become TCU football coach. TCU has hired New Mexico's Jason Eck as its new football coach, replacing the fired Sonny Dykes."
         }
       ]
     },
@@ -691,6 +675,22 @@
       "matched": true,
       "injuries": [
         {
+          "player_name": "Boise State",
+          "position": null,
+          "status": null,
+          "body_part": "Foot",
+          "confidence_score": 0.75,
+          "source_headline": "Boise State secures Pac-12 championship, eyes 'huge opportunity' in CFP. Boise State defeated San Diego State 28-17 in the Pac-12 championship game to improve to 11-2 with a victory that likely wraps up a berth in the 12-team College Football Playoff."
+        },
+        {
+          "player_name": null,
+          "position": null,
+          "status": null,
+          "body_part": "Foot",
+          "confidence_score": 0.75,
+          "source_headline": "No. 23 Boise State beats San Diego State 28-17 in Pac-12 title game to likely wrap up playoff spot. \u2014 Sire Gaines ran for a career-best three touchdowns and No. 23 Boise State beat San Diego State 28-17 on Friday night in the Pac-12 championship game to likely wrap up a spot in the College Football Playoff."
+        },
+        {
           "player_name": null,
           "position": null,
           "status": null,
@@ -705,22 +705,6 @@
           "body_part": "Hip",
           "confidence_score": 0.75,
           "source_headline": "Connelly: Breaking down all 10 conference championship games. Conference championships and CFP spots and seeding are on the line. We've got the keys to every matchup."
-        },
-        {
-          "player_name": null,
-          "position": null,
-          "status": null,
-          "body_part": "Foot",
-          "confidence_score": 0.75,
-          "source_headline": "Ranking the top 75 college football recruiting classes for 2027. Where the top 75 classes stand as the early signing period opens."
-        },
-        {
-          "player_name": null,
-          "position": null,
-          "status": null,
-          "body_part": "Hip",
-          "confidence_score": 0.75,
-          "source_headline": "Betting lines for conference championships: Utes, Hurricanes slim favorites. Pdds and FPI predictions for all 10 conference championship games including Utah-Texas Tech, Miami-Wake Forest, Georgia-Texas."
         }
       ]
     },
@@ -822,33 +806,41 @@
           "player_name": null,
           "position": null,
           "status": null,
+          "body_part": "Back",
+          "confidence_score": 0.75,
+          "source_headline": "Ranking the 35 best conference championship games ever. With the 24-team playoff ending the conference championship system next season, Bill Connelly looks back at the best title games ever played."
+        },
+        {
+          "player_name": "Texas' Colin Simmons",
+          "position": null,
+          "status": "QUESTIONABLE",
+          "body_part": "Back",
+          "confidence_score": 1.0,
+          "source_headline": "Texas' Colin Simmons ready for full workload vs. Georgia, sources say. Texas star pass rusher Colin Simmons is expected to return for the SEC championship game, while Georgia running back Nate Frazier is considered a game-time decision, sources told ESPN."
+        },
+        {
+          "player_name": "SEC Nation",
+          "position": null,
+          "status": null,
+          "body_part": "Rib",
+          "confidence_score": 0.75,
+          "source_headline": "SEC Nation crew's anticipation for title game fuels fired up preview. On SEC Now, Chase Daniel describes the SEC champ players as \"elite\" while Tim Tebow wonders if Texas can flip the tables on Georgia with pressure through physicality."
+        },
+        {
+          "player_name": null,
+          "position": null,
+          "status": null,
           "body_part": "Foot",
           "confidence_score": 0.75,
-          "source_headline": "Where is 'College GameDay'? 2026 schedule, locations, recaps. What is the \"College GameDay\" schedule? Find out more about where the program will be each week of the 2026 college football season."
+          "source_headline": "Big 12 championship: College football winners, records, stats. Oklahoma has won the most Big 12 championships in college football history. Check out more event records, stats and all-time winners now."
         },
         {
           "player_name": null,
           "position": null,
           "status": null,
-          "body_part": "Hip",
+          "body_part": "Foot",
           "confidence_score": 0.75,
-          "source_headline": "What to know about 'College GameDay' at the SEC Championship. \"College GameDay\" heads to Atlanta for the SEC Championship."
-        },
-        {
-          "player_name": null,
-          "position": null,
-          "status": null,
-          "body_part": "Hip",
-          "confidence_score": 0.75,
-          "source_headline": "What every CFB team is wearing this conference championship weekend. Teams have adopted several philosophies about what to wear for their respective title games, from classic threads to alternate colors."
-        },
-        {
-          "player_name": null,
-          "position": null,
-          "status": null,
-          "body_part": "Hip",
-          "confidence_score": 0.75,
-          "source_headline": "Connelly: Breaking down all 10 conference championship games. Conference championships and CFP spots and seeding are on the line. We've got the keys to every matchup."
+          "source_headline": "Most college football conference championship titles by team. Oklahoma has won more conference championships than any other college football team, with 50 titles. Check out other top performers now."
         }
       ]
     },
@@ -859,33 +851,41 @@
           "player_name": null,
           "position": null,
           "status": null,
+          "body_part": "Back",
+          "confidence_score": 0.75,
+          "source_headline": "Ranking the 35 best conference championship games ever. With the 24-team playoff ending the conference championship system next season, Bill Connelly looks back at the best title games ever played."
+        },
+        {
+          "player_name": "Texas' Colin Simmons",
+          "position": null,
+          "status": "QUESTIONABLE",
+          "body_part": "Back",
+          "confidence_score": 1.0,
+          "source_headline": "Texas' Colin Simmons ready for full workload vs. Georgia, sources say. Texas star pass rusher Colin Simmons is expected to return for the SEC championship game, while Georgia running back Nate Frazier is considered a game-time decision, sources told ESPN."
+        },
+        {
+          "player_name": "SEC Nation",
+          "position": null,
+          "status": null,
+          "body_part": "Rib",
+          "confidence_score": 0.75,
+          "source_headline": "SEC Nation crew's anticipation for title game fuels fired up preview. On SEC Now, Chase Daniel describes the SEC champ players as \"elite\" while Tim Tebow wonders if Texas can flip the tables on Georgia with pressure through physicality."
+        },
+        {
+          "player_name": null,
+          "position": null,
+          "status": null,
           "body_part": "Foot",
           "confidence_score": 0.75,
-          "source_headline": "Where is 'College GameDay'? 2026 schedule, locations, recaps. What is the \"College GameDay\" schedule? Find out more about where the program will be each week of the 2026 college football season."
+          "source_headline": "Big 12 championship: College football winners, records, stats. Oklahoma has won the most Big 12 championships in college football history. Check out more event records, stats and all-time winners now."
         },
         {
           "player_name": null,
           "position": null,
           "status": null,
-          "body_part": "Hip",
+          "body_part": "Foot",
           "confidence_score": 0.75,
-          "source_headline": "What to know about 'College GameDay' at the SEC Championship. \"College GameDay\" heads to Atlanta for the SEC Championship."
-        },
-        {
-          "player_name": null,
-          "position": null,
-          "status": null,
-          "body_part": "Hip",
-          "confidence_score": 0.75,
-          "source_headline": "What every CFB team is wearing this conference championship weekend. Teams have adopted several philosophies about what to wear for their respective title games, from classic threads to alternate colors."
-        },
-        {
-          "player_name": null,
-          "position": null,
-          "status": null,
-          "body_part": "Hip",
-          "confidence_score": 0.75,
-          "source_headline": "Connelly: Breaking down all 10 conference championship games. Conference championships and CFP spots and seeding are on the line. We've got the keys to every matchup."
+          "source_headline": "Most college football conference championship titles by team. Oklahoma has won more conference championships than any other college football team, with 50 titles. Check out other top performers now."
         }
       ]
     },
@@ -897,12 +897,12 @@
       "matched": true,
       "injuries": [
         {
-          "player_name": "Texas' Sarkisian",
+          "player_name": null,
           "position": null,
           "status": null,
           "body_part": "Hip",
           "confidence_score": 0.75,
-          "source_headline": "Texas' Sarkisian says it'd be wrong to penalize losers of conference title games. Texas coach Steve Sarkisian doesn't believe teams competing in conference championship games should be penalized in the CFP committee's final rankings."
+          "source_headline": "What every CFB team is wearing this conference championship weekend. Teams have adopted several philosophies about what to wear for their respective title games, from classic threads to alternate colors."
         },
         {
           "player_name": null,
@@ -910,7 +910,15 @@
           "status": null,
           "body_part": "Hip",
           "confidence_score": 0.75,
-          "source_headline": "No. 10 Indiana, No. 15 UCLA will lean on defensive strengths in the Big Ten championship game finale. \u2014 No. 10 Indiana and No. 15 UCLA can toss out the..."
+          "source_headline": "Connelly: Breaking down all 10 conference championship games. Conference championships and CFP spots and seeding are on the line. We've got the keys to every matchup."
+        },
+        {
+          "player_name": "Texas' Sarkisian",
+          "position": null,
+          "status": null,
+          "body_part": "Hip",
+          "confidence_score": 0.75,
+          "source_headline": "Texas' Sarkisian says it'd be wrong to penalize losers of conference title games. Texas coach Steve Sarkisian doesn't believe teams competing in conference championship games should be penalized in the CFP committee's final rankings."
         }
       ]
     },
@@ -929,25 +937,9 @@
           "player_name": null,
           "position": null,
           "status": null,
-          "body_part": "Hip",
+          "body_part": "Foot",
           "confidence_score": 0.75,
-          "source_headline": "Connelly: Breaking down all 10 conference championship games. Conference championships and CFP spots and seeding are on the line. We've got the keys to every matchup."
-        },
-        {
-          "player_name": null,
-          "position": null,
-          "status": null,
-          "body_part": "Back",
-          "confidence_score": 0.75,
-          "source_headline": "2027 NFL draft Big Board rankings: Mel Kiper's top 25 prospects, best by position. Four quarterbacks who could go early? More changes in the rankings? Mel Kiper Jr. stacks the best players on the 2027 draft board as of December."
-        },
-        {
-          "player_name": "Texas' Sarkisian",
-          "position": null,
-          "status": null,
-          "body_part": "Hip",
-          "confidence_score": 0.75,
-          "source_headline": "Texas' Sarkisian says it'd be wrong to penalize losers of conference title games. Texas coach Steve Sarkisian doesn't believe teams competing in conference championship games should be penalized in the CFP committee's final rankings."
+          "source_headline": "Utah, Devon Dampier rally for 34-33 win over Texas Tech on TD with 3 seconds left for Big 12 title. \u2014 Devon Dampier and No. 2 Utah are still undefeated and taking the Big 12 title into the College Football Playoff after a stunning comeback over the defending conference champion."
         }
       ]
     },
@@ -958,6 +950,22 @@
     "Wake Forest": {
       "matched": true,
       "injuries": [
+        {
+          "player_name": null,
+          "position": null,
+          "status": null,
+          "body_part": "Back",
+          "confidence_score": 0.75,
+          "source_headline": "Ranking the 35 best conference championship games ever. With the 24-team playoff ending the conference championship system next season, Bill Connelly looks back at the best title games ever played."
+        },
+        {
+          "player_name": "Jake Dickert",
+          "position": null,
+          "status": null,
+          "body_part": "Quad",
+          "confidence_score": 0.75,
+          "source_headline": "Jake Dickert: Wake Forest 'undersold' with only one player on All-ACC first team. Wake Forest coach Jake Dickert bristled when asked about his Demon Deacons placing only one player on the All-ACC first team after his squad finished second in the conference."
+        },
         {
           "player_name": null,
           "position": null,
@@ -973,22 +981,6 @@
           "body_part": "Hip",
           "confidence_score": 0.75,
           "source_headline": "Connelly: Breaking down all 10 conference championship games. Conference championships and CFP spots and seeding are on the line. We've got the keys to every matchup."
-        },
-        {
-          "player_name": "Texas' Sarkisian",
-          "position": null,
-          "status": null,
-          "body_part": "Hip",
-          "confidence_score": 0.75,
-          "source_headline": "Texas' Sarkisian says it'd be wrong to penalize losers of conference title games. Texas coach Steve Sarkisian doesn't believe teams competing in conference championship games should be penalized in the CFP committee's final rankings."
-        },
-        {
-          "player_name": null,
-          "position": null,
-          "status": null,
-          "body_part": "Back",
-          "confidence_score": 0.75,
-          "source_headline": "Ranking the 35 best conference championship games ever. With the 24-team playoff ending the conference championship system next season, Bill Connelly looks back at the best title games ever played."
         }
       ]
     },
