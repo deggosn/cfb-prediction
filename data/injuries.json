@@ -1,11 +1,19 @@
 {
-  "generated_at": "2026-12-11T04:10:54.165505+00:00",
+  "generated_at": "2026-12-12T04:04:19.463470+00:00",
   "season": 2026,
   "week": 15,
   "teams": {
     "Army": {
       "matched": true,
       "injuries": [
+        {
+          "player_name": null,
+          "position": null,
+          "status": null,
+          "body_part": "Foot",
+          "confidence_score": 0.75,
+          "source_headline": "College football betting: One bet to make for every bowl game. Mark Zinno provides one bet to make for every college football bowl game, spanning from Dec. 15 through Jan. 2."
+        },
         {
           "player_name": null,
           "position": null,
@@ -21,22 +29,6 @@
           "body_part": "Foot",
           "confidence_score": 0.75,
           "source_headline": "Where is 'College GameDay'? 2026 schedule, locations, recaps. What is the \"College GameDay\" schedule? Find out more about where the program will be each week of the 2026 college football season."
-        },
-        {
-          "player_name": null,
-          "position": null,
-          "status": null,
-          "body_part": "Foot",
-          "confidence_score": 0.75,
-          "source_headline": "2026 College Football Playoff and bowl game schedule: When and where to watch. The official bowl schedule is here! Over the course of six weeks, 37 bowl games and 11 CFP games will be played."
-        },
-        {
-          "player_name": null,
-          "position": null,
-          "status": null,
-          "body_part": "Hip",
-          "confidence_score": 0.75,
-          "source_headline": "Army-Navy game looks evenly matched as Midshipmen try to win third straight in the rivalry. Army is heading to a bowl game after winning its most recent game. Navy fell just short of bowl eligibility because of a slow start but"
         }
       ]
     },
@@ -153,14 +145,6 @@
           "body_part": "Hip",
           "confidence_score": 0.75,
           "source_headline": "Lamson leads Montana State to Big Sky title with 42-16 win over Montana. \u2014 Justin Lamson threw for three touchdowns and added 123 yards rushing and Montana State roared away from Montana to win the 126th Brawl of the Wild and Big Sky Conference championship 42-16 on Saturday."
-        },
-        {
-          "player_name": null,
-          "position": null,
-          "status": null,
-          "body_part": "Back",
-          "confidence_score": 0.75,
-          "source_headline": "Lamson and White lead Montana State over Northern Colorado 31-21. \u2014 Quarterback Justin Lamson ran for two touchdowns, Jared White surpassed 100 yards rushing with a score, and Montana State beat Northern Colorado 31-21 on Saturday night."
         }
       ]
     },
@@ -215,14 +199,6 @@
           "body_part": "Foot",
           "confidence_score": 0.75,
           "source_headline": "South Dakota beats Northern Arizona 35-28 in FCS playoffs, advances to 4th straight quarterfinals. \u2014 Austyn Modrzewski threw a 26-yard touchdown pass to Chris Herrin and added a 1-yard rushing TD to help No. 10 seed South Dakota beat seventh-seeded Northern Arizona beat South Dakota 35-28 on Saturday night in the second round of the Football..."
-        },
-        {
-          "player_name": "South Dakota State",
-          "position": null,
-          "status": null,
-          "body_part": "Shin",
-          "confidence_score": 0.75,
-          "source_headline": "South Dakota State builds big lead then holds off South Dakota 31-21. \u2014 Chase Mason threw two touchdown passes for South Dakota State, and Josiah Johnson and James Basinger combined for 200 yards rushing and two scores as the Jackrabbits built a 28-point lead and then held off South Dakota for a 31-21 victory on..."
         }
       ]
     },
@@ -236,14 +212,6 @@
           "body_part": "Foot",
           "confidence_score": 0.75,
           "source_headline": "South Dakota beats Northern Arizona 35-28 in FCS playoffs, advances to 4th straight quarterfinals. \u2014 Austyn Modrzewski threw a 26-yard touchdown pass to Chris Herrin and added a 1-yard rushing TD to help No. 10 seed South Dakota beat seventh-seeded Northern Arizona beat South Dakota 35-28 on Saturday night in the second round of the Football..."
-        },
-        {
-          "player_name": "South Dakota State",
-          "position": null,
-          "status": null,
-          "body_part": "Shin",
-          "confidence_score": 0.75,
-          "source_headline": "South Dakota State builds big lead then holds off South Dakota 31-21. \u2014 Chase Mason threw two touchdown passes for South Dakota State, and Josiah Johnson and James Basinger combined for 200 yards rushing and two scores as the Jackrabbits built a 28-point lead and then held off South Dakota for a 31-21 victory on..."
         }
       ]
     },
